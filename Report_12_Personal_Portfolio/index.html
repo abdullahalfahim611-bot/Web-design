@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullah Al Fahim | 4th/CST Portfolio — NIT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand"><span class="brand-dot"></span><span>fahim.cst</span></a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn btn-ghost" type="button" aria-label="Toggle theme">Theme</button>
+        <button id="menuBtn" class="menu-btn" type="button" aria-label="Open menu">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero"><div class="container hero-grid">
+      <div>
+        <span class="badge">National Institute of Technology (NIT) · 4th/CST</span>
+        <h1>Abdullah Al Fahim</h1>
+        <p class="subtitle">Computer Science &amp; Technology student building clean web interfaces, Python &amp; OOP tools, and structured solutions grounded in digital systems and algorithms.</p>
+        <div class="cta-row">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="https://github.com/abdullahalfahim611-bot" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="mono-tag">// student_profile.json</div>
+        <div class="avatar-box">
+          <img id="profileImg" src="../fahim.jpeg" alt="Abdullah Al Fahim profile photo" class="avatar-img" />
+          <div class="avatar-controls">
+            <label for="photoUpload" class="btn btn-secondary btn-sm">Upload Photo</label>
+            <input id="photoUpload" type="file" accept="image/*" hidden />
+            <button id="resetPhotoBtn" type="button" class="btn btn-ghost btn-sm">Reset</button>
+          </div>
+          <p class="avatar-hint">Your profile photo is stored in the repository root as <code>fahim.jpeg</code>.</p>
+        </div>
+        <dl class="meta-list">
+          <div><dt>Name</dt><dd>Abdullah Al Fahim</dd></div>
+          <div><dt>Institute</dt><dd>National Institute of Technology (NIT)</dd></div>
+          <div><dt>Department</dt><dd>4th/CST</dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:abdullahalfahim611@gmail.com">abdullahalfahim611@gmail.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/abdullahalfahim611-bot" target="_blank" rel="noopener noreferrer">abdullahalfahim611-bot</a></dd></div>
+        </dl>
+      </aside>
+    </div></section>
+    <section id="about" class="section"><div class="container">
+      <h2 class="section-title">About</h2>
+      <p class="section-lead">I am a 4th/CST student at the National Institute of Technology (NIT) with a strong interest in frontend web design, Python object-oriented programming, error-detection fundamentals, and hardware-software literacy.</p>
+    </div></section>
+    <section id="skills" class="section"><div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="grid-3">
+        <article class="card"><h3>Web &amp; UI Engineering</h3><ul class="tag-list"><li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>Responsive Layout</li></ul></article>
+        <article class="card"><h3>Programming &amp; CS Core</h3><ul class="tag-list"><li>Python &amp; OOP</li><li>Data Structures</li><li>Hamming Code</li><li>Problem Solving</li></ul></article>
+        <article class="card"><h3>Systems &amp; Tooling</h3><ul class="tag-list"><li>Digital Logic &amp; Gates</li><li>Git &amp; GitHub</li><li>VS Code / PyCharm</li><li>Diagnostics</li></ul></article>
+      </div>
+    </div></section>
+    <section id="projects" class="section"><div class="container">
+      <div class="section-head"><h2 class="section-title">Projects</h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" type="button">All</button><button class="filter-btn" data-filter="web" type="button">Web</button><button class="filter-btn" data-filter="cs" type="button">CS &amp; Python</button>
+        </div>
+      </div>
+      <div id="projectsGrid" class="grid-2"></div>
+    </div></section>
+    <section id="experience" class="section"><div class="container">
+      <h2 class="section-title">Experience &amp; Milestones</h2>
+      <div class="timeline">
+        <div class="timeline-item"><span class="time">Current · 4th/CST</span><h3>Computer Science &amp; Technology Coursework — NIT</h3><p>Practicing structured coding, OOP design patterns, logic circuits, and version control workflows on GitHub.</p></div>
+        <div class="timeline-item"><span class="time">Academic Labs</span><h3>Python OOP &amp; Error-Control Implementations</h3><p>Built modular lab utilities covering inheritance hierarchies, parity/Hamming checks, and clear documentation.</p></div>
+        <div class="timeline-item"><span class="time">Independent Practice</span><h3>Responsive Web Design &amp; Diagnostics</h3><p>Developed accessible multi-page frontends and ran hardware/system verification routines.</p></div>
+      </div>
+    </div></section>
+    <section id="contact" class="section"><div class="container contact-box">
+      <div><h2 class="section-title">Contact</h2><p class="section-lead">Open to CST collaborations, study groups, and open-source repositories.</p>
+        <p class="contact-email"><strong>Email:</strong> <a href="mailto:abdullahalfahim611@gmail.com">abdullahalfahim611@gmail.com</a></p>
+        <div class="contact-actions"><button id="copyEmailBtn" class="btn btn-secondary" type="button">Copy Email</button><a href="https://github.com/abdullahalfahim611-bot" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a></div>
+      </div>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label><span>Your Name</span><input type="text" name="name" required placeholder="Enter your name" /></label>
+        <label><span>Email</span><input type="email" name="email" required placeholder="you@example.com" /></label>
+        <label><span>Message</span><textarea name="message" rows="4" required placeholder="Write a short message..."></textarea></label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-wrap">
+    <span>Abdullah Al Fahim · National Institute of Technology (NIT) · 4th/CST</span>
+    <div class="footer-links"><a href="mailto:abdullahalfahim611@gmail.com">abdullahalfahim611@gmail.com</a><span>·</span><a href="https://github.com/abdullahalfahim611-bot" target="_blank" rel="noopener noreferrer">github.com/abdullahalfahim611-bot</a></div>
+  </div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
